@@ -1,0 +1,5 @@
+.app {
+  display: flex;
+  place-items: center;
+  background-color: white;
+}
